@@ -14,3 +14,5 @@ console.log(student)
 student.collage='kgisl'
 console.log(student)
 console.log(student)
+
+console.log(student)
